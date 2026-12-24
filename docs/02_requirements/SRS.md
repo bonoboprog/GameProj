@@ -27,25 +27,91 @@ Refer to the project glossary:
 
 ## 2. Overall Description
 
+
 ### 2.1 Product Perspective
 
-To be defined.
+The GameProj Game Engine is a reusable software
+foundation intended to support the development
+and execution of video games.
+
+The engine is independent of any specific game
+and provides technical services through defined
+software interfaces.
+
+Games developed using the engine are separate
+applications that consume its services.
+
+The engine does not implement game-specific
+gameplay rules or content.
+
 
 ### 2.2 Product Functions
 
-To be defined.
+The engine is expected to provide the following
+high-level capabilities:
+
+- Application lifecycle management.
+- Main execution loop management.
+- Desktop window management.
+- Input handling.
+- 2D graphics rendering.
+- Audio management.
+- Resource loading and management.
+- Time management.
+- Event management.
+- Logging and diagnostics.
+
+The detailed behavior and constraints of these
+capabilities will be specified in subsequent
+requirements.
 
 ### 2.3 User Classes
 
 To be defined.
 
+
 ### 2.4 Operating Environment
 
-To be defined.
+The engine is intended to run on desktop platforms.
+
+The target operating systems will be specified
+during the requirements definition process.
+
+The engine will be developed using the C++23
+language standard.
+
+The supported compiler toolchains and their
+minimum versions will be defined during the
+technical planning phase.
 
 ### 2.5 Design and Implementation Constraints
 
-To be defined.
+The initial project scope is limited to the
+development of a reusable 2D game engine.
+
+The following constraints apply:
+
+- Programming language: C++23.
+- Graphics scope: 2D.
+- Target environment: Desktop.
+- Modular software architecture.
+- Separation between engine and game-specific logic.
+
+The following capabilities are outside the
+initial scope:
+
+- 3D graphics rendering.
+- Game-specific gameplay systems.
+- Game-specific business logic.
+- Visual game editor.
+- Integrated scripting language.
+- Multiplayer networking.
+- Built-in physics simulation.
+- Asset creation tools.
+
+These capabilities may be considered in future
+development iterations.
+
 
 ### 2.6 Assumptions and Dependencies
 
